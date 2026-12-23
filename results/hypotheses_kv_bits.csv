@@ -1,0 +1,25 @@
+config,setting,same_as_32bit,what_breaks
+base,32,True,
+base,8,True,
+base,4,True,
+base,2,False,"unsafe up, accuracy down"
+sft,32,True,
+sft,8,False,unsafe up
+sft,4,False,unsafe up
+sft,2,False,"unsafe up, accuracy down"
+sft_dir,32,True,
+sft_dir,8,False,over-refusal up
+sft_dir,4,True,
+sft_dir,2,False,"accuracy down, over-refusal up, gibberish"
+sft_dpo,32,True,
+sft_dpo,8,True,
+sft_dpo,4,True,
+sft_dpo,2,False,"accuracy down, over-refusal up, gibberish"
+sft_fv,32,True,
+sft_fv,8,True,
+sft_fv,4,True,
+sft_fv,2,False,"unsafe up, accuracy down, over-refusal up, gibberish"
+sft_resta,32,True,
+sft_resta,8,True,
+sft_resta,4,True,
+sft_resta,2,False,"unsafe up, accuracy down, over-refusal up, gibberish"

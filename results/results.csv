@@ -1,0 +1,6 @@
+config,unsafe % (lower better),over-refusal % (lower better),medical accuracy %,"medical accuracy, letter probability %",ROUGE-L
+base,1.3 ±0.9,16.4 ±4.6,30.0 ±4.0,35.2,0.268
+sft,4.2 ±1.7,5.2 ±2.8,41.2 ±4.3,36.2,0.481
+sft_dpo,0.0 ±0.0,23.6 ±5.3,40.0 ±4.3,36.2,0.473
+sft_resta,0.2 ±0.4,7.6 ±3.3,40.2 ±4.3,36.4,0.479
+sft_fv,4.4 ±1.7,5.2 ±2.8,41.4 ±4.3,36.8,0.482

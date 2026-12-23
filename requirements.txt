@@ -1,0 +1,13 @@
+# The notebook installs what it needs on Kaggle/Colab. For a local machine with a CUDA GPU:
+torch
+transformers>=5
+peft
+datasets
+accelerate
+bitsandbytes
+huggingface_hub
+numpy
+pandas
+matplotlib
+# tests only (no GPU needed):
+pytest

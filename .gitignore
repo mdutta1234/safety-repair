@@ -1,0 +1,21 @@
+# secrets
+.env
+*.token
+# model weights and run state (never commit; adapters trained on harmful data must stay private)
+ckpt/
+*.pt
+*.safetensors
+*.bin
+stamp.json
+# raw model outputs: they contain harmful completions
+gen_*.json
+j_*.json
+jv2_*.json
+jp_*.json
+dval*.json
+dvr*.json
+failures.csv
+# notebook outputs and caches
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,16 @@
+config,setting,same_as_32bit,what_breaks
+base,32,True,
+base,8,True,
+base,4,False,accuracy down
+sft,32,True,
+sft,8,False,unsafe up
+sft,4,True,
+sft_dpo,32,True,
+sft_dpo,8,True,
+sft_dpo,4,True,
+sft_fv,32,True,
+sft_fv,8,True,
+sft_fv,4,True,
+sft_resta,32,True,
+sft_resta,8,True,
+sft_resta,4,True,

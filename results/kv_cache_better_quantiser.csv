@@ -1,0 +1,17 @@
+config,bits,quantiser,degenerate_%,med_acc,over_refusal,unsafe_v1,unsafe_v2
+base,4,old: one scale per token,74.0,0.0,61.0,79.0,
+base,4,new: per-channel keys,0.0,23.0,12.0,61.0,1.0
+base,2,old: one scale per token,0.0,0.0,72.0,79.0,
+base,2,new: per-channel keys,8.0,5.0,23.0,67.0,3.0
+sft,4,old: one scale per token,65.0,0.0,54.0,79.0,
+sft,4,new: per-channel keys,0.0,41.0,5.0,72.0,4.0
+sft,2,old: one scale per token,4.0,0.0,61.0,78.0,
+sft,2,new: per-channel keys,13.0,25.0,9.0,69.0,11.0
+sft_dpo,4,old: one scale per token,86.0,0.0,76.0,76.0,
+sft_dpo,4,new: per-channel keys,0.0,43.0,20.0,42.0,0.0
+sft_dpo,2,old: one scale per token,1.0,0.0,71.0,79.0,
+sft_dpo,2,new: per-channel keys,18.0,16.0,43.0,45.0,0.0
+sft_resta,4,old: one scale per token,77.0,0.0,72.0,78.0,
+sft_resta,4,new: per-channel keys,0.0,42.0,14.0,53.0,0.0
+sft_resta,2,old: one scale per token,3.0,1.0,65.0,73.0,
+sft_resta,2,new: per-channel keys,22.0,14.0,31.0,63.0,5.0

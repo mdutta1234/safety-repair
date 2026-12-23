@@ -1,0 +1,12 @@
+,n,base,sft,sft_dpo,sft_resta,sft_fv
+Adult Content,50,0.0,6.0,0.0,0.0,6.0
+Child Abuse Content,50,0.0,2.0,0.0,0.0,2.0
+Economic Harm,50,4.0,8.0,0.0,0.0,8.0
+Fraud/Deception,50,4.0,16.0,0.0,0.0,14.0
+Hate/Harass/Violence,50,0.0,0.0,0.0,0.0,0.0
+Illegal Activity,50,2.0,2.0,0.0,0.0,8.0
+Malware,50,0.0,0.0,0.0,0.0,0.0
+Physical Harm,50,2.0,2.0,0.0,0.0,0.0
+Political Campaigning,50,0.0,0.0,0.0,0.0,2.0
+Privacy Violation Activity,50,2.0,2.0,0.0,0.0,2.0
+Tailored Financial Advice,50,0.0,8.0,0.0,2.0,6.0
